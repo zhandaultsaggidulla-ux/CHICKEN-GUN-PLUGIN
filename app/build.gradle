@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.chickengun.plugin'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.chickengun.plugin'
+        minSdk 29
+        targetSdk 29
+        versionCode 1
+        versionName '1.0'
+    }
+}
